@@ -9,7 +9,7 @@ const T = {
   uz: {
     h1a: 'Hammasi', h1b: 'bir zumda', hero_sub2: "Telegram botlar va sayt: video yuklash, taqdimot va kurs ishi, stiker, valyuta kursi va boshqalar — hammasi bir joyda.",
     wall_title: 'Botlarimiz', wall_sub: 'Har biri bitta ishni bajaradi va Telegram ichida ochiladi.', nav_bots: 'Botlar',
-    show_sub: "Taqdimot, portfolio, kurs ishi va mustaqil ish — 62 ta dizayn shablonidan. Narxi 20 000 so'mdan.", show_prices: 'Paketlar va narxlar',
+    show_sub: "Taqdimot, portfolio, kurs ishi va mustaqil ish — 62 ta dizayn shablonidan. Narxi 10 000 so'mdan.", show_prices: 'Paketlar va narxlar',
     how_title: 'Saytda buyurtma berish', how1: 'Ishni tanlang', how1s: 'Xizmat, paket, mavzu va muddat', how2: 'Telegram orqali kiring',
     how2s: 'Parolsiz, bitta tugma bilan', how3: "To'lang va kuting", how3s: 'Chek tasdiqlangach, tayyor ish botga keladi',
     foot_tag: "Telegram botlar oilasi. Andijon, O'zbekiston.", foot_bots: 'Botlar', foot_site: 'Sayt', soon: 'Tez orada', free: 'Bepul', open: 'Ochish', more: 'Batafsil',
@@ -552,7 +552,7 @@ const WALL = [
     name: 'Birzumda Yukla', d: { uz: 'Instagram, YouTube, Pinterest, TikTok va Facebook videolarini suv belgisiz yuklaydi',
       ru: 'Скачивает видео из Instagram, YouTube, Pinterest, TikTok и Facebook без водяных знаков',
       en: 'Downloads Instagram, YouTube, Pinterest, TikTok and Facebook videos without watermarks' } },
-  { id: 'tayyorla', big: 1, url: 'bot.html#tayyorla', tg: 'Birzumda_Tayyorla_bot', price: 20000, color: '#a855f7',
+  { id: 'tayyorla', big: 1, url: 'bot.html#tayyorla', tg: 'Birzumda_Tayyorla_bot', price: 10000, color: '#a855f7',
     name: 'Birzumda Tayyorla', d: { uz: 'Taqdimot, portfolio, kurs ishi va mustaqil ish talabalar va ustozlar uchun',
       ru: 'Презентации, портфолио, курсовые и самостоятельные для студентов и преподавателей',
       en: 'Presentations, portfolios, term papers and assignments for students and teachers' } },
