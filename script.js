@@ -107,7 +107,7 @@ const T = {
   en: {
     h1a: 'Everything', h1b: 'in an instant', hero_sub2: 'Telegram bots and a website: video downloads, presentations and papers, stickers, exchange rates and more — all in one place.',
     wall_title: 'Our bots', wall_sub: 'Each one does one job and opens right inside Telegram.', nav_bots: 'Bots',
-    show_sub: 'Presentations, portfolios, term papers and assignments — 62 design templates. From 20,000 sum.', show_prices: 'Plans and prices',
+    show_sub: 'Presentations, portfolios, term papers and assignments — 62 design templates. From 10,000 sum.', show_prices: 'Plans and prices',
     how_title: 'Ordering on the website', how1: 'Choose the work', how1s: 'Service, plan, topic and deadline', how2: 'Log in with Telegram',
     how2s: 'No password, one tap', how3: 'Pay and relax', how3s: 'Once the receipt is checked, the work arrives in the bot',
     foot_tag: 'A family of Telegram bots. Andijan, Uzbekistan.', foot_bots: 'Bots', foot_site: 'Website', soon: 'Soon', free: 'Free', open: 'Open', more: 'Details',
