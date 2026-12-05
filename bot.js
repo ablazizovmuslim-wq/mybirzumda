@@ -210,7 +210,7 @@ function renderMeta() {
     BOT.channel ? [b('m_channel'), `<a href="https://t.me/${BOT.channel}" target="_blank" rel="noopener">@${BOT.channel}</a>`] : null,
     [b('m_lang'), '🇺🇿 UZ · 🇷🇺 RU · 🇬🇧 EN'],
     [b('m_price'), botId === 'yukla' ? b('free') : `${b('from')} 10 000 so'm`],
-    [b('m_support'), '<a href="https://t.me/Abdulazizov_prince" target="_blank" rel="noopener">@Abdulazizov_prince</a>']
+    [b('m_support'), '<a href="https://t.me/Birzumda_Support_bot?start=tayyorla" target="_blank" rel="noopener">@Birzumda_Support_bot</a>']
   ].filter(Boolean);
   $('#meta').innerHTML = rows.map(([k, v]) => `<div class="meta"><span class="muted">${k}</span><b>${v}</b></div>`).join('');
 }

@@ -52,7 +52,7 @@ const T = {
     q1: 'Botlar bepulmi?', a1: "Birzumda Yukla to'liq bepul. Birzumda Tayyorla'da ishlar tarifga qarab pullik, lekin haftalik promokodlar bor.",
     q2: "Buyurtma qancha vaqtda tayyor bo'ladi?", a2: "To'lov tasdiqlangandan so'ng tayyor ish darhol botga yuboriladi.",
     q3: 'Saytga qanday kiraman?', a3: '"Kirish" tugmasini bosing va Telegram orqali tasdiqlang. Parol kerak emas.',
-    q4: "Muammo bo'lsa kimga yozaman?", a4: 'Texnik yordam: @Abdulazizov_prince',
+    q4: "Muammo bo'lsa kimga yozaman?", a4: 'Texnik yordam: @Birzumda_Support_bot',
     support: 'Texnik yordam:'
   },
   ru: {
@@ -101,7 +101,7 @@ const T = {
     q1: 'Боты бесплатные?', a1: 'Birzumda Yukla полностью бесплатный. В Birzumda Tayyorla работы платные по тарифам, но каждую неделю есть промокоды.',
     q2: 'Как быстро будет готов заказ?', a2: 'После подтверждения оплаты готовая работа сразу приходит в бота.',
     q3: 'Как войти на сайт?', a3: 'Нажмите «Войти» и подтвердите через Telegram. Пароль не нужен.',
-    q4: 'Куда писать, если проблема?', a4: 'Техподдержка: @Abdulazizov_prince',
+    q4: 'Куда писать, если проблема?', a4: 'Техподдержка: @Birzumda_Support_bot',
     support: 'Техподдержка:'
   },
   en: {
@@ -150,7 +150,7 @@ const T = {
     q1: 'Are the bots free?', a1: 'Birzumda Yukla is completely free. Birzumda Tayyorla works are paid by plan, with weekly promo codes.',
     q2: 'How fast is an order ready?', a2: 'Once payment is confirmed, the finished work is sent to the bot right away.',
     q3: 'How do I log in?', a3: 'Tap "Log in" and confirm in Telegram. No password needed.',
-    q4: 'Who do I contact if something breaks?', a4: 'Support: @Abdulazizov_prince',
+    q4: 'Who do I contact if something breaks?', a4: 'Support: @Birzumda_Support_bot',
     support: 'Support:'
   }
 };
